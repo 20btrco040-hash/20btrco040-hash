@@ -27,6 +27,7 @@ I enjoy exploring new technologies, developing projects, sharing knowledge, and 
 - JavaScript
 - HTML
 - CSS
+- c
 
 **Libraries and Tools**
 - Pandas
